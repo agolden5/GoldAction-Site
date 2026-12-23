@@ -11,11 +11,12 @@
   margin-inline: auto;
 }
 
+/* Design review 11/25: labels in the body face, sentence case, no tracking.
+   The monospace all-caps label read as template chrome. */
 .eyebrow {
-  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-  font-size: .76rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 .button { border-radius: .4rem; }
@@ -43,7 +44,8 @@
   line-height: 1;
 }
 
-.home-intro h1 em { color: #ffba41; font-style: normal; }
+/* One colour for the whole headline; gold is kept for the button and price. */
+.home-intro h1 em { color: inherit; font-style: normal; }
 .home-intro .lede { color: #dfdeea; }
 .home-intro .text-link { color: var(--paper); }
 .home-intro .text-link:hover { color: #ffcd73; }
@@ -51,8 +53,15 @@
 .button-gold { background: var(--gold); color: var(--ink); }
 .button-gold:hover { background: #ffd180; color: var(--ink); }
 
-.explorer {
+.home-price { margin-top: 1rem; color: var(--paper); font-size: clamp(1rem, 1.9vw, 1.15rem); }
+.home-price strong { color: #ffba41; font-weight: 850; }
+.home-aside { margin-top: 1.1rem; color: #dfdeea; font-size: .95rem; }
+.home-aside .text-link { margin-left: .25rem; }
+
+.text-example {
   min-width: 0;
+  max-width: 30rem;
+  margin: 0;
   overflow: hidden;
   border: 1px solid #e8d9bf;
   border-radius: .85rem;
@@ -61,124 +70,30 @@
   box-shadow: .65rem .65rem 0 #30263b;
 }
 
-.explorer-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
+.text-example figcaption {
   padding: 1.2rem clamp(.9rem, 3vw, 1.65rem);
   border-bottom: 1px solid var(--line);
 }
 
-.explorer-head h2 { font-size: clamp(1.55rem, 3vw, 2.65rem); }
-.explorer-head .eyebrow { margin: 0 0 .35rem; }
-.explorer-mark {
-  display: grid;
-  flex: none;
-  width: 2.7rem;
-  height: 2.7rem;
-  place-items: center;
-  border: 1px solid #e6bf74;
-  border-radius: 50%;
-  background: #ffebbe;
-  color: #554016;
-  font-size: 1.45rem;
-  line-height: 1;
-}
-
-.explorer-controls, .explorer-content {
-  padding: 1rem clamp(.9rem, 3vw, 1.65rem) 0;
-}
-
-.explorer-controls fieldset { margin-bottom: .85rem; }
-.explorer-controls fieldset:last-child { margin-bottom: 0; }
-.explorer-controls legend {
-  margin-bottom: .35rem;
-  color: var(--body);
-  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-  font-size: .72rem;
-  letter-spacing: .035em;
-}
-
-.choice-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem; }
-.choice-row label {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.75rem;
-  padding: .27rem .15rem;
-  border: 1px solid var(--line);
-  border-radius: .3rem;
-  background: var(--bg);
+.text-example figcaption .eyebrow { margin: 0 0 .35rem; }
+.text-example h2 { font-size: clamp(1.4rem, 2.6vw, 2.1rem); }
+.text-example-body { padding: 1.1rem clamp(.9rem, 3vw, 1.65rem) 1.2rem; }
+.text-example-from { margin: 0; color: var(--ink); font-size: .85rem; font-weight: 750; }
+.text-bubble {
+  max-width: 34ch;
+  margin-top: .45rem;
+  padding: .8rem 1rem;
+  border-radius: 1.1rem 1.1rem 1.1rem .3rem;
+  background: #ece7da;
   color: var(--ink);
-  font-size: .8rem;
-  font-weight: 700;
-  line-height: 1.15;
-  text-align: center;
-  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
 }
-
-.choice-row label:has(:checked) {
-  border-color: #a77113;
-  background: #ffe8b2;
-  box-shadow: inset 0 -.18rem 0 #a77113;
-}
-
-.choice-row label:focus-within { outline: 2px solid var(--gold-deep); outline-offset: 2px; }
-.choice-row input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  clip-path: inset(50%);
-  overflow: hidden;
-}
-
-.explorer-steps label {
-  border: 0;
-  border-top: 2px solid #b9ad97;
-  border-radius: 0 0 .3rem .3rem;
-  background: transparent;
-}
-
-.explorer-content article {
-  padding: .9rem 1rem .55rem;
-  border: 1px solid var(--line);
-  border-radius: .45rem;
-  background: var(--bg);
-}
-
-.explorer-content article + article { margin-top: .65rem; }
-.explorer-content h3 {
-  margin: 0 0 .3rem;
-  color: var(--gold-deep);
-  font-size: .76rem;
-  letter-spacing: .035em;
-  text-transform: uppercase;
-}
-.explorer-content [data-stage] { min-height: 6rem; }
-.explorer-content [data-stage] + [data-stage]:not([hidden]) { margin-top: .55rem; }
-.explorer-content strong { color: var(--ink); font-size: 1.04rem; }
-.explorer-content p { margin-top: .22rem; font-size: .9rem; line-height: 1.5; }
-.explorer-content a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .85rem; }
-.explorer-buttons { display: flex; gap: .5rem; padding: .65rem clamp(.9rem, 3vw, 1.65rem) 0; }
-.explorer-buttons button { min-height: 2.75rem; padding: .38rem .78rem; font-size: .85rem; }
-.explorer-buttons [aria-disabled="true"] { opacity: .55; cursor: default; }
-.explorer-note { margin: .65rem 0 0; padding: 0 clamp(.9rem, 3vw, 1.65rem) 1rem; color: var(--muted); font-size: .8rem; }
-
-.home-ways .tiles article {
-  padding: 1.05rem 1.35rem 1.25rem 0;
-  border: 0;
-  border-top: 2px solid #c6a871;
-  border-radius: 0;
-  background: transparent;
-}
-
-.home-ways .tiles a { display: inline-block; padding-block: .55rem; }
+.text-example-note { margin-top: .9rem; color: var(--muted); font-size: .8rem; }
 
 .product-section { padding-block: clamp(2.8rem, 6vw, 5.2rem); }
 .product-intro { border-top: 1px solid var(--line); background: var(--paper); }
-.product-section .rule { width: 2.6rem; height: .19rem; margin-bottom: 1rem; background: var(--gold); }
 .product-section .section-intro { max-width: 67ch; margin-top: 1rem; font-size: clamp(1rem, 1.8vw, 1.12rem); }
 .tinted { background: var(--band); }
 
@@ -224,6 +139,13 @@
 .price .per { font-weight: 650; }
 .price-terms { margin: .45rem 0 1.3rem; padding-left: 1.15rem; }
 .price-note { margin-top: 1rem; font-size: .92rem; }
+.price-cards { display: grid; gap: 1.25rem; max-width: 35rem; margin-top: 1.65rem; }
+.price-cards .price-card { margin-top: 0; }
+/* Free-month button and its terms: the terms sit right beside the button,
+   at the same size as the button's text (the button uses font: inherit). */
+.trial-offer { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.trial-offer .button { flex: 0 1 auto; max-width: 100%; }
+.trial-offer .trial-terms { flex: 1 1 14rem; min-width: 0; margin: 0; color: var(--ink); font-size: inherit; line-height: 1.45; }
 .product-section kbd { padding: .08em .22em; border: 1px solid var(--line); border-radius: .2em; background: var(--paper); color: var(--ink); }
 .contact-card { max-width: 36rem; margin-top: 1.5rem; overflow-wrap: anywhere; }
 .demo-card { max-width: 36rem; margin-top: 1.75rem; padding: 1.15rem 1.25rem; border: 1px solid var(--line); border-left: .3rem solid var(--gold); border-radius: .55rem; background: var(--bg); }
@@ -285,12 +207,10 @@
   .shell, .product-section .wrap { width: min(100% - 2rem, var(--front-width)); }
   .home-hero-grid { grid-template-columns: 1fr; gap: 2.35rem; }
   .home-intro h1 { font-size: clamp(2.5rem, 9vw, 5.6rem); }
-  .explorer { max-width: 36rem; }
   .steps, .policy-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 23rem) {
-  .choice-row label { padding-inline: .16rem; font-size: .76rem; }
   .contact-card dl { grid-template-columns: 1fr; gap: .18rem; }
   .contact-card dd + dt { margin-top: .4rem; }
 }
@@ -301,7 +221,7 @@
     grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
     gap: clamp(2rem, 8vw, 6rem);
   }
-  .pricing-layout .price-card { margin-top: 0; }
+  .pricing-layout .price-cards { margin-top: 0; }
 }
 
 /* Mobile UX fixes, 11/24/2026 */
@@ -334,3 +254,12 @@
 }
 .result-tag.is-live { border-color: var(--gold-deep); background: var(--gold); color: var(--ink); }
 .result-panel { scroll-margin-top: 1rem; }
+
+/* Mobile UX follow-ups, 11/25/2026 */
+
+/* Contact email as a full-width button, one tap to a pre-addressed email. */
+.contact-card dd a.contact-email { display: flex; justify-content: center; width: 100%; text-align: center; overflow-wrap: anywhere; }
+
+/* Price on the consultancy page's product card. */
+.project .project-price { color: var(--ink); font-size: 1.05rem; }
+.project .project-price strong { font-weight: 850; }
