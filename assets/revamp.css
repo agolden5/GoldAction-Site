@@ -260,7 +260,10 @@
 /* Mobile UX follow-ups, 11/25/2026 */
 
 /* Contact email as a full-width button, one tap to a pre-addressed email. */
-.contact-card dd a.contact-email { display: flex; justify-content: center; width: 100%; text-align: center; overflow-wrap: anywhere; }
+/* "Email us" on top, the address below in a smaller size. The address may
+   wrap only after the @ (the <wbr>), never inside the domain. */
+.contact-card dd a.contact-email { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem; width: 100%; line-height: 1.3; text-align: center; overflow-wrap: normal; }
+.contact-email-address { font-size: .85rem; font-weight: 500; overflow-wrap: normal; word-break: normal; }
 
 /* Price on the consultancy page's product card. */
 .project .project-price { color: var(--ink); font-size: 1.05rem; }
