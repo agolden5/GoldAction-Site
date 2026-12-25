@@ -118,11 +118,14 @@
             message from the business's messaging number to the number that
             placed the call. The message acknowledges the missed call and
             includes a link to the business's booking, ordering, or contact page.
-            The Service sends a single automated message per missed call. Unless
-            the business uses the optional two-way texting feature, the Service
-            is not a two-way conversation channel: inbound replies are monitored
-            for opt-out keywords so that those requests are honored, and are not
-            routed to the business. If the business uses two-way texting, replies
+            Unless the business uses the optional two-way texting feature, the
+            Service sends a single automated message per missed call and is
+            not a two-way conversation channel: the business does not answer
+            from its messaging number. Inbound replies are checked for opt-out
+            keywords and other requests to stop, so that those requests are
+            honored. If the business has turned on text forwarding, they are
+            also passed to the business as described in Section 6.9.
+            If the business uses two-way texting, replies
             are also forwarded to the business and may be answered by the
             business or by an automated assistant that uses artificial
             intelligence (AI), using only information the business has approved.
@@ -180,6 +183,13 @@
               assistant says that it is an automated assistant when it first
               replies to you, and it answers truthfully if you ask whether you
               are talking to a person.
+            </li>
+            <li>
+              If the business uses text forwarding, the texts you send to its
+              number are passed to the business with your phone number, and
+              the business may be told when your call is missed. With text
+              forwarding alone, the business doesn't answer from that number,
+              but it may call you back.
             </li>
             <li>
               If the business uses two-way texting, you can ask to talk to a
@@ -241,7 +251,7 @@
               address you give us for it are accurate, the person who uses
               that mobile number has personally agreed in writing to get the
               texts, and you'll tell us at once if either one changes or that
-              person stops working with you;
+              person stops working with you.
             </li>
             <li>
               You'll keep forwarded messages private, use them only to respond
