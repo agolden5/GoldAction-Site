@@ -73,6 +73,7 @@
         <nav id="site-navigation" class="site-primary" aria-label="Main navigation">
           <a href="/">Home</a>
           <a href="/#about">Missed-Call Text-Back</a>
+          <a href="/voice/">Voice line</a>
           <a href="/consulting/">Consultancy</a>
           <a href="/playground/">Playground</a>
           <a href="/#contact" class="site-contact-link">Contact</a>
@@ -100,8 +101,9 @@
 
           <p>
             Golden Intelligence LLC ("Golden Intelligence," "we," "us," or "our")
-            operates an automated missed-call text-back SMS service, with an
-            optional two-way texting feature for businesses that choose it. This
+            operates an automated missed-call text-back SMS service, with
+            optional two-way texting and AI phone answering for businesses that
+            choose them. This
             Privacy Policy explains what information we collect, why we collect it, how
             long we keep it, and who it is shared with.
           </p>
@@ -109,8 +111,9 @@
           <p>
             This policy covers two groups of people: the small businesses that
             subscribe to our service (our "clients"), and the individuals who
-            call those businesses and receive an automated text message in
-            response ("callers" or "you").
+            call those businesses and get an automated text message in
+            response, or whose call is answered by our AI assistant ("callers"
+            or "you").
           </p>
 
           <h2>1. Our role: we act on behalf of the business you called</h2>
@@ -168,6 +171,12 @@
               keyword, we record that your number has opted out so that we do not
               message you again.
             </li>
+            <li>
+              <strong>Calls answered by a business's AI assistant.</strong> If
+              the business uses AI Phone Answering, your phone number, the date,
+              time and length of the call, and what you say, handled as described
+              in Section 4C.
+            </li>
           </ul>
           <p>
             We do not collect your name, email address, physical address, payment
@@ -204,6 +213,11 @@
               automated assistant;
             </li>
             <li>
+              If the business uses AI Phone Answering, answer calls for the
+              business with an AI assistant and send the business a summary, as
+              described in Section 4C;
+            </li>
+            <li>
               Receive inbound replies and check them for opt-out keywords so
               that opt-out requests are honored;
             </li>
@@ -236,7 +250,7 @@
             <strong>
               We do not use caller phone numbers or message content for
               advertising, profiling, or any purpose unrelated to delivering the
-              text-back service.
+              services described in this policy.
             </strong>
           </p>
 
@@ -338,6 +352,16 @@
             </li>
           </ul>
 
+          <h2 id="ai-calls">4C. Calls answered by our AI assistant</h2>
+          <ul>
+            <li><strong>What we collect:</strong> the caller's phone number, the time and length of the call, and a written summary of the call, built from the details the AI assistant collected (such as name, callback number and what they need).</li>
+            <li><strong>Recording and transcripts.</strong> We don't keep recordings of calls. Our voice AI provider, ElevenLabs, turns the call into text and keeps a written transcript for about one day before deleting it. Its backup copies and system logs may last longer.</li>
+            <li><strong>How long we keep it:</strong> The written summary sent to the business is deleted from our systems within 30 days of the call; backup copies expire shortly after. We keep the call details (number, time, length and outcome) for up to four years after our last call or message with that number. Opt-out requests are kept permanently so we can honor them.</li>
+            <li><strong>AI processing.</strong> ElevenLabs sends the text of the call, with information the business has approved, to an AI model made by Anthropic or, as a backup, Google, which writes the assistant's replies. That text includes anything said on the call. Anthropic and Google handle it under their own terms and their agreements with ElevenLabs, and may keep a copy for a time. After the call, ElevenLabs also uses AI to write a short title and summary of it. ElevenLabs chooses that AI model, and it may come from a company not named in this policy.</li>
+            <li><strong>Who else is involved.</strong> Twilio carries the call. Our system writes a summary of the call for the business. It includes your phone number, the time of the call, your name if you give it, what you need, and other details you give that help the business call you back. If you mention an emergency or a crisis, the summary may say so. Our email provider, Resend, delivers it to the business by email. Section 6 lists the companies we use.</li>
+            <li><strong>Saying no to texts:</strong> if a caller says not to text them, we don't, and we add the number to that business's opt-out list.</li>
+          </ul>
+
           <h2>5. How long we keep information</h2>
           <p>
             We keep information only as long as it is needed for the purposes
@@ -350,6 +374,10 @@
               four (4) years from the date of collection, consistent with
               applicable statutes of limitations, after which such data is
               deleted or de-identified.
+            </li>
+            <li>
+              <strong>Calls answered by a business's AI assistant:</strong> see
+              Section 4C.
             </li>
             <li>
               Test copies of conversations, with phone numbers shortened to the
@@ -431,6 +459,23 @@
               our behalf to draft automated replies.
             </li>
             <li>
+              <strong>Eleven Labs Inc. (ElevenLabs), our voice AI provider.</strong>
+              For our phone demo line and for businesses that use AI Phone
+              Answering, ElevenLabs processes your phone number and the call on
+              our behalf.
+            </li>
+            <li>
+              <strong>Google LLC and Anthropic, PBC, AI model providers used by
+              ElevenLabs.</strong> For the same calls, their AI models process the
+              text of the call to write the assistant's replies.
+            </li>
+            <li>
+              <strong>Plus Five Five, Inc. (Resend), our email provider.</strong>
+              Resend delivers our emails, including call summaries to businesses
+              that use AI Phone Answering and alerts to our own team that may
+              include all or part of a caller's phone number.
+            </li>
+            <li>
               <strong>Legal compliance.</strong> We may disclose information if
               required by law, subpoena, or court order, or where necessary to
               investigate fraud, abuse, or a threat to safety.
@@ -441,7 +486,9 @@
             operate our service: Twilio, Inc. (SMS/messaging carrier gateway),
             Supabase, Inc. (database and backend infrastructure), Fly.io, Inc.
             (application hosting), and Anthropic, PBC (AI processing for two-way
-            texting). These providers process personal information solely to support the
+            texting). We also use Eleven Labs Inc. (voice AI for our phone demo
+            line and for AI Phone Answering), which uses AI models from
+            Anthropic, PBC and Google LLC. These providers process personal information solely to support the
             operation of our service on our behalf.
           </p>
 
@@ -514,6 +561,7 @@
         <nav aria-label="Footer navigation">
           <a href="/">Home</a>
           <a href="/#about">Missed-Call Text-Back</a>
+          <a href="/voice/">Voice line</a>
           <a href="/consulting/">Consultancy</a>
           <a href="/playground/">Playground</a>
           <a href="/privacy/">Privacy Policy</a>

@@ -268,3 +268,46 @@
 /* Price on the consultancy page's product card. */
 .project .project-price { color: var(--ink); font-size: 1.05rem; }
 .project .project-price strong { font-weight: 850; }
+
+/* Voice line page and the voice pricing block, 12/23/2026 */
+
+/* Big, full-width tap targets on phones; normal width from tablet up. */
+.voice-button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding-inline: 1.4rem; font-size: 1.08rem; font-weight: 750; text-align: center; }
+.voice-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.voice-hero .voice-button-ghost { border: 2px solid var(--paper); background: transparent; color: var(--paper); }
+.voice-hero .voice-button-ghost:hover { background: var(--paper); color: var(--ink); }
+.voice-trust { margin-top: 1.1rem; color: #dfdeea; font-size: 1rem; }
+.voice-list { display: grid; gap: .85rem; max-width: 60ch; margin: 1.4rem 0 0; padding-left: 1.4rem; font-size: clamp(1rem, 1.8vw, 1.12rem); }
+.voice-list strong { color: var(--ink); }
+.voice-demo { max-width: 44rem; }
+.voice-demo .voice-list { margin-top: 0; }
+.voice-demo .demo-number { font-size: 1.2rem; font-weight: 750; color: var(--ink); }
+.voice-small { margin-top: 1rem; color: var(--muted); font-size: .9rem; }
+.voice-faq { max-width: 60ch; margin: 1.4rem 0 0; }
+.voice-faq dt { margin-top: 1.2rem; color: var(--ink); font-weight: 750; }
+.voice-faq dd { margin: .3rem 0 0; }
+
+/* Plans: Founding first on phones, side by side (Voice line first) on desktop. */
+.voice-plans { display: grid; gap: 1.25rem; margin-top: 1.65rem; }
+.voice-plans .price-card { display: flex; flex-direction: column; max-width: none; margin-top: 0; }
+.voice-plans .price-card h3 { margin: 0; }
+.voice-plans .price-terms { flex: 1 1 auto; margin-top: .8rem; }
+.voice-plans .price-terms li + li { margin-top: .4rem; }
+.voice-plan-founding { order: -1; }
+.voice-extras { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+.voice-extras p, .voice-other ul { margin-top: .4rem; }
+.voice-other { margin-top: 1.75rem; }
+.voice-other .trial-offer { margin-top: .85rem; }
+.small-print { margin: 1.75rem 0 0; padding-left: 1.15rem; color: var(--muted); font-size: .9rem; }
+.small-print li + li { margin-top: .3rem; }
+.voice-notes { padding-block: 2rem; border-top: 1px solid var(--line); }
+.voice-notes .small-print { margin-top: 0; }
+
+@media (max-width: 40rem) {
+  .voice-button { width: 100%; }
+}
+
+@media (min-width: 50.001rem) {
+  .voice-plans, .voice-extras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .voice-plan-founding { order: 0; }
+}

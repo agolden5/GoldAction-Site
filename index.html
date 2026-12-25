@@ -28,6 +28,7 @@
         <nav id="site-navigation" class="site-primary" aria-label="Main navigation">
           <a href="/" aria-current="page">Home</a>
           <a href="/#about">Missed-Call Text-Back</a>
+          <a href="/voice/">Voice line</a>
           <a href="/consulting/">Consultancy</a>
           <a href="/playground/">Playground</a>
           <a href="/#contact" class="site-contact-link">Contact</a>
@@ -133,37 +134,57 @@
         </div>
       </section>
 
-      <section id="pricing" class="product-section">
-        <div class="wrap pricing-layout">
-          <div>
-            <h2>Pricing</h2>
-            <p class="section-intro">
-              One flat monthly price, month to month. No contract and no
-              commitment beyond the current billing cycle.
-            </p>
-          </div>
-          <div class="price-cards">
-            <div class="price-card" aria-labelledby="plan-textback-title">
-              <h3 id="plan-textback-title">Missed-Call Text-Back</h3>
-              <div class="price">
-                <span class="amount">$79</span>
-                <span class="per">/ month</span>
-              </div>
+      <section id="pricing" class="product-section voice-pricing" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <h2 id="pricing-title">Pricing</h2>
+          <div class="voice-plans">
+            <div class="price-card voice-plan-standard" aria-labelledby="plan-voice-title">
+              <h3 id="plan-voice-title">Voice line</h3>
               <ul class="price-terms">
-                <li>Cancel anytime.</li>
+                <li>$149/month. Includes 200 minutes of answered calls and missed-call text-back. Extra minutes $0.35 each.</li>
+                <li>$199 one-time setup, charged only when your line goes live. Nothing charged at sign-up.</li>
+                <li>30-day money-back guarantee on your first monthly fee (extra minutes and setup not included). Month to month, cancel anytime.</li>
+                <li>Up to 400 minutes a month. Past that, missed calls get text-back until your next month.</li>
               </ul>
-              <div class="trial-offer">
-                <a class="button" href="mailto:support@goldaction.net?subject=Missed-Call%20Text-Back%3A%20free%20month" aria-describedby="trial-terms">Start my free month</a>
-                <p id="trial-terms" class="trial-terms">First month free, then $79/month billed automatically unless you cancel. No setup fee.</p>
-              </div>
-              <p class="trial-links"><a href="/terms/">Terms</a> &middot; <a href="/terms/#6">How to cancel</a></p>
-              <p class="price-note">
-                Automatically texts customers who call and reach voicemail — with a
-                link to book, order, or contact you directly — so they don't hang
-                up and call a competitor.
-              </p>
+              <a class="button voice-button" href="mailto:support@goldaction.net">Get started</a>
+            </div>
+            <div class="price-card voice-plan-founding" aria-labelledby="plan-founding-title">
+              <h3 id="plan-founding-title">Founding offer</h3>
+              <ul class="price-terms">
+                <li>Founding offer for our first 10 shops (ends Feb 28, 2027): $129/month locked for 12 months, no setup fee.</li>
+                <li>First 30 days free from go-live. Card required. Then $129/month, billed automatically unless you cancel.</li>
+                <li>No extra-minute charges during your free 30 days.</li>
+              </ul>
+              <a class="button voice-button" href="mailto:support@goldaction.net">Claim a founding spot</a>
             </div>
           </div>
+          <div class="voice-extras">
+            <div>
+              <h3>Pay yearly (after your first paid month)</h3>
+              <p>12 months for the price of 10: $1,490 a year, or $1,290 for founding shops. Charged up front and renews yearly unless you cancel.</p>
+            </div>
+            <div>
+              <h3>Only want after-hours answering?</h3>
+              <p>Same price. Your assistant answers after hours, and daytime missed calls get the text-back.</p>
+            </div>
+          </div>
+          <div class="voice-other">
+            <h3>Other services</h3>
+            <ul>
+              <li id="trial-terms"><strong>Missed-Call Text-Back: $79 a month.</strong> First month free, then $79/month billed automatically unless you cancel.</li>
+            </ul>
+            <div class="trial-offer">
+              <a class="button" href="mailto:support@goldaction.net?subject=Missed-Call%20Text-Back%3A%20free%20month" aria-describedby="trial-terms">Start my free month</a>
+            </div>
+            <p class="trial-links"><a href="/terms/">Terms</a> &middot; <a href="/terms/#6">How to cancel</a></p>
+          </div>
+          <ul class="small-print">
+            <li>An AI assistant answers in your business's name and says it's an AI at the start of every call.</li>
+            <li>We don't keep recordings of calls. The shop gets a written summary.</li>
+            <li>Not an emergency service. Callers in an emergency are told to call 911.</li>
+            <li>Prices don't include any sales tax that may apply.</li>
+            <li><a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a></li>
+          </ul>
         </div>
       </section>
 
@@ -243,6 +264,7 @@
         <nav aria-label="Footer navigation">
           <a href="/">Home</a>
           <a href="/#about">Missed-Call Text-Back</a>
+          <a href="/voice/">Voice line</a>
           <a href="/consulting/">Consultancy</a>
           <a href="/playground/">Playground</a>
           <a href="/privacy/">Privacy Policy</a>
