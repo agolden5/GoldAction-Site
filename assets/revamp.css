@@ -242,7 +242,7 @@
 .voice-extras p, .voice-other ul { margin-top: .4rem; }
 .voice-other { margin-top: 1.75rem; }
 .voice-other p { max-width: 60ch; margin-top: .4rem; }
-.plan-details { margin-top: 1rem; }
+.plan-details { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1rem; }
 .small-print { margin: 1.75rem 0 0; padding-left: 1.15rem; color: var(--muted); font-size: .9rem; }
 .small-print li + li { margin-top: .3rem; }
 .voice-notes { padding-block: 2rem; border-top: 1px solid var(--line); }
