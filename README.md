@@ -1,10 +1,10 @@
 # goldaction.net
 
-Public website for **Golden Intelligence LLC**. The homepage leads with the missed-call text-back service and links to the consultancy. All five pages share the same header and footer navigation.
+Public website for **Golden Intelligence LLC**. The homepage leads with AI Phone Answering, then missed-call text-back. All five pages share the same header and footer navigation.
 
 | Path | Page |
 | --- | --- |
-| `index.html` | Homepage: missed-call text-back, how it works, pricing, and messaging policy |
+| `index.html` | Homepage: AI Phone Answering, how it works, plans, missed-call text-back with its demo line, and messaging policy |
 | `privacy/index.html` | Privacy Policy at `/privacy/` |
 | `terms/index.html` | Terms of Service at `/terms/` |
 | `consulting/index.html` | Consultancy and founder portfolio at `/consulting/` |
