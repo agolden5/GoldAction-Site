@@ -1,0 +1,116 @@
+/* Everything under the first screen. Night, then paper, then gold, then paper, then night. */
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:24px}
+.wrap{width:100%;padding-left:var(--pad);padding-right:var(--pad)}
+h2,.big{font:600 clamp(38px,5.6vw,124px)/1 "GI Display",Arial,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+.night{background:#090E2A;color:#fff}
+.still{font-size:17px;color:#fff;text-wrap:balance}
+
+/* who it's for: one sentence, one screen */
+.who{background:linear-gradient(#050817,#090E2A 78%);padding:clamp(88px,13vw,220px) 0 clamp(84px,12vw,190px)}
+.who h2{max-width:13.5em}
+.who p{margin:clamp(24px,3vw,44px) 0 0;max-width:31em;font-size:clamp(18px,1.6vw,23px);line-height:1.5;color:var(--moon)}
+
+/* how it will work: one band of sound changes shape as you scroll */
+.how{position:relative}
+.how-head .still{margin-top:18px}
+.scene{display:none}
+.steps4{list-style:none;margin-top:44px;display:grid;gap:44px}
+.steps4 h3{font:600 clamp(33px,4.3vw,96px)/1.02 "GI Display",Arial,sans-serif;letter-spacing:-.032em}
+.steps4 .n{display:block;font:600 18px/1 "GI Text",Arial,sans-serif;letter-spacing:0;color:var(--gold);margin-bottom:16px}
+.steps4 p{margin-top:16px;max-width:25em;font-size:clamp(18px,1.5vw,22px);line-height:1.5;color:var(--moon)}
+/* phone: a narrow strip of sound runs down beside the words; nothing sticks to the screen */
+.js .story{--s:clamp(78px,25vw,168px);position:relative;margin-top:44px}
+.js .scene{display:block;position:absolute;left:0;top:0;bottom:0;width:var(--s)}
+.scene canvas{display:block;width:100%;height:100%}
+.js .steps4{margin-top:0;display:block;padding-left:calc(var(--s) + clamp(20px,6vw,48px))}
+.js .steps4 li{min-height:calc(var(--s)*1.45 + 88px);padding-bottom:46px}
+.js .steps4 h3{font-size:clamp(25px,7.2vw,48px);line-height:1.06}.js .steps4 .n{margin-bottom:12px}.js .steps4 p{margin-top:12px}
+.js .steps4 li:last-child{min-height:calc(var(--s)*1.45 + 30px);padding-bottom:0}
+
+/* what it doesn't do: each line runs out into silence */
+.limits{background:linear-gradient(#090E2A,#050817);padding:clamp(76px,7vw,120px) 0 clamp(120px,14vw,220px)}
+.limits ul{list-style:none;margin-top:clamp(36px,5vw,76px)}
+.limits li{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px);padding:clamp(20px,2.3vw,34px) 0;font:600 clamp(22px,2.55vw,40px)/1.16 "GI Display",Arial,sans-serif;letter-spacing:-.022em}
+.limits li span{max-width:32em}
+.limits li::after{content:"";flex:1;min-width:0;height:5px;background:radial-gradient(circle,#4A5590 2.2px,#0000 2.7px) 0 50%/16px 5px repeat-x}
+
+/* questions: daylight. The same paper the summary arrived on */
+.faq{position:relative;margin-top:-56px;background:#fff;color:var(--ink);border-radius:clamp(26px,3.4vw,52px) clamp(26px,3.4vw,52px) 0 0;padding:clamp(72px,10vw,160px) 0 clamp(80px,10vw,160px)}
+.qs{margin-top:36px;border-top:1px solid var(--line)}
+.qs details{border-bottom:1px solid var(--line)}
+.qs summary{display:flex;justify-content:space-between;align-items:center;gap:24px;list-style:none;cursor:pointer;min-height:68px;padding:18px 0}
+.qs summary::-webkit-details-marker{display:none}
+.qs h3{font:600 clamp(20px,1.75vw,26px)/1.25 "GI Display",Arial,sans-serif;letter-spacing:-.018em}
+/* open and closed are drawn with the page's own bars */
+.qs summary::after{content:"";flex:none;width:26px;height:26px;background:linear-gradient(currentColor,currentColor) 4px 50%/4px 8px no-repeat,linear-gradient(currentColor,currentColor) 11px 50%/4px 22px no-repeat,linear-gradient(currentColor,currentColor) 18px 50%/4px 12px no-repeat;color:#B87400;transition:transform .35s var(--ease)}
+.qs details[open] summary::after{transform:rotate(90deg)}
+.qs summary:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.qs p{padding:0 50px 26px 0;max-width:36em;font-size:18px;line-height:1.55;color:#353C5E}
+.faq :focus-visible,.tb :focus-visible{outline-color:#8A5600}
+
+/* one gold screen, one button */
+.cta{position:relative;overflow:hidden;background:var(--gold);color:var(--ink);padding:clamp(88px,12vw,190px) 0 clamp(210px,23vw,380px)}
+.cta h2{max-width:11em}
+.cta .acts{margin-top:clamp(28px,3.4vw,50px)}
+.btn.ink{background:var(--ink);color:#fff}.btn.ink:hover{background:#1D2452}
+.cta .mail{margin-top:22px;font-size:18px}.cta .mail a,.tb a:not(.btn){text-underline-offset:4px}
+.cta canvas{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(170px,19vw,320px)}
+.cta :focus-visible{outline-color:var(--ink)}
+
+/* text-back: calm, every word open */
+.tb{background:#F1F3F9;color:var(--ink);padding:clamp(76px,9vw,150px) 0}
+.tb h2{font-size:clamp(34px,3.9vw,62px)}
+.tb .sum{margin-top:22px;max-width:27em;font-size:clamp(19px,1.6vw,23px);line-height:1.45}
+.tb .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.tb .acts a:not(.btn){font-weight:600;padding:11px 0}
+.demo{margin-top:44px;padding:28px 24px;background:#fff;border-radius:22px}
+.demo .kicker{font-weight:600;color:#8A5600}
+.demo h3{margin-top:4px;font:600 28px/1.15 "GI Display",Arial,sans-serif;letter-spacing:-.022em}
+.demo .tel{margin:14px 0 16px}
+.demo .tel a{font:600 clamp(31px,3vw,44px)/1.1 "GI Display",Arial,sans-serif;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.demo .tel a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.demo p{line-height:1.55}.demo .links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:10px;font-weight:600}.demo .links a{display:inline-block;padding:10px 0}
+.service{margin-top:36px;max-width:40em;font-size:17px;line-height:1.6;color:#353C5E}
+
+/* a page that is only paper: the messaging policy */
+.paper{padding-top:76px;background:var(--night)}html:not(.js) .paper{padding-top:10px}
+.policy{background:#fff;color:var(--ink);border-radius:clamp(26px,3.4vw,52px) clamp(26px,3.4vw,52px) 0 0;padding:clamp(56px,8vw,130px) 0 clamp(70px,9vw,140px)}
+.policy h1{font-size:clamp(38px,5.6vw,92px)}
+.policy .intro{margin-top:clamp(20px,2.4vw,34px);max-width:36em;font-size:clamp(18px,1.5vw,21px);line-height:1.55;color:#353C5E}
+.pgrid{display:grid;gap:36px;margin-top:clamp(44px,5vw,76px)}
+.pgrid>div{border-top:1px solid var(--line);padding-top:24px}
+.pgrid h3{font:600 clamp(23px,1.9vw,28px)/1.2 "GI Display",Arial,sans-serif;letter-spacing:-.02em}
+.pgrid p{margin-top:12px;max-width:36em;font-size:17px;line-height:1.6;color:#353C5E}
+.pgrid kbd{font:600 15px/1 "GI Text",Arial,sans-serif;background:#E6E9F3;color:var(--ink);border-radius:6px;padding:3px 7px;white-space:nowrap}
+.policy a{color:var(--ink);font-weight:600;text-underline-offset:4px}.policy :focus-visible{outline-color:#8A5600}
+
+/* contact and footer */
+.end{padding:clamp(76px,9vw,150px) 0 40px}
+.end h2{font-size:clamp(34px,3.9vw,62px)}
+.end .addr{margin-top:22px}
+.end .addr a{font:600 clamp(20px,6.5vw,84px)/1.1 "GI Display",Arial,sans-serif;letter-spacing:-.03em;color:var(--gold);text-decoration:none}
+.end .addr a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.14em}
+.end .who-we{margin-top:20px;font-size:18px;color:var(--moon)}
+.foot{margin-top:clamp(64px,8vw,130px);padding-top:28px;border-top:1px solid #262D5C}
+.foot nav{display:flex;flex-wrap:wrap;gap:2px 26px;margin:14px 0 20px}
+.foot nav a{color:var(--moon);text-decoration:none;padding:11px 0}.foot nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.foot small{font-size:15px;color:#A9B1D0}
+
+/* side by side: desktops, and a phone turned on its side */
+@media(min-width:960px),(min-width:540px) and (max-height:520px){
+.js .story{display:grid;margin-top:0;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:clamp(30px,4vw,72px)}
+.js .scene{grid-area:1/2;position:sticky;left:auto;bottom:auto;width:auto;z-index:1;height:100vh;height:100svh;margin:0 calc(var(--pad)*-1) 0 0;background:none}
+.js .steps4{grid-area:1/1;padding-left:0}
+.js .steps4 h3{font-size:clamp(33px,4.3vw,96px);line-height:1.02}.js .steps4 .n{margin-bottom:16px}.js .steps4 p{margin-top:16px}
+.js .steps4 li,.js .steps4 li:last-child{min-height:88vh;min-height:88svh;padding:0;display:flex;flex-direction:column;justify-content:center}
+}
+@media(min-width:760px){.pgrid{grid-template-columns:1fr 1fr;gap:48px clamp(40px,6vw,110px)}}
+@media(min-width:960px){.paper,html:not(.js) .paper{padding-top:92px}
+.faq .split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:clamp(40px,6vw,110px);align-items:start}
+.faq h2{position:sticky;top:64px}.qs{margin-top:10px}
+.tb .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);align-items:start;grid-template-rows:auto 1fr}.demo{grid-area:1/2/3/3}
+.demo{margin-top:0;padding:38px 40px 32px;border-radius:26px}
+.foot .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 40px}.foot nav{margin:0}.foot small{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
